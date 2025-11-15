@@ -1,6 +1,6 @@
 {
-  "name": "@100xdevs/common",
-  "version": "1.0.2",
+  "name": "@onlysarthak2/common",
+  "version": "1.0.4",
   "description": "",
   "main": "dist/index.js",
   "scripts": {
@@ -10,6 +10,10 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "user": "^0.0.0",
     "zod": "^3.21.4"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
